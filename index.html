@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Caca</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <ul>
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#form">Form</a></li>
+    <li><a href="#login">Login</a></li>
+  </ul>
+</nav>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="home">
+  <div class="home-content">
+    <div class="text">
+      <h1 class="typing-text"></h1> 
+      <p class="greeting">Hey there! 👋</p>
+      <p class="desc">
+        Welcome to my little corner on the web! Aku student Pendidikan Informatika & Komputer 
+        yang suka belajar hal baru dan bereksperimen dengan teknologi. Let’s grow, learn, and 
+        create cool things together!
+      </p>
+      <a href="#about" class="btn">Read More</a>
+    </div>
+
+    <div class="carousel">
+      <div class="image-container">
+        <img src="foto 3.jpg">
+        <img src="foto 4.jpg">
+        <img src="foto 5.jpg">
+        <img src="foto 6.jpg">
+        <img src="foto 7.jpg">
+        <img src="foto 3.jpg">
+        <img src="foto 4.jpg">
+        <img src="foto 5.jpg">
+        <img src="foto 6.jpg">
+        <img src="foto 7.jpg">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="about-section">
+  <div class="about-container">
+
+    <div class="about-left">
+      <img src="foto 2.jpg" class="profile-photo">
+
+      <div class="qr-area">
+        <img src="barcode song.png">
+        <p>🎧Scan to see my playlist!</p>
+      </div>
+    </div>
+
+    <div class="about-right">
+      <div class="about-box">
+        <p><strong>Hi there! 👋</strong><br>
+        Namaku <strong>Anastasya Maharani Putri</strong>, tapi teman-teman biasa memanggilku Anas, Tasya, Caca, atau Ana. 
+        Aku adalah mahasiswa PTIK D24 di jurusan Informatika dan Komputer, tepatnya di Prodi Pendidikan Teknik Informatika dan Komputer. 
+        Aku lahir di Makassar pada 16 Maret 2006, dan saat ini aku tinggal di Jalan Rappocini Raya. 
+        Aku beragama Islam dan merupakan anak pertama dari empat bersaudara. 
+        Di waktu luang, aku suka menonton film, mendengarkan lagu, dan scroll TikTok.</p>
+      </div>
+
+      <div class="sky-box">
+        <h2>Pieces of My Sky ☁️</h2>
+        <div class="sky-gallery">
+          <div class="sky-item"><img src="langit2.jpg"></div>
+          <div class="sky-item"><img src="sunset1.jpeg"></div>
+          <div class="sky-item"><img src="langit 3.jpg"></div>
+          <div class="sky-item"><img src="langit3.jpg"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="contact-section">
+  <summary>Contact Person</summary>
+  <div class="contact-info">
+    <a href="https://www.instagram.com/notcaacaa" target="_blank">@notcaacaa</a>
+    <span>📞 085823877291</span>
+  </div>
+</div>
+
+<!-- ================= FORM ================= -->
+<section id="form" class="form-wrapper">
+  <div class="right-panel">
+    <h2>FORMULIR DATA DIRI</h2>
+    <form>
+      <input type="text" placeholder="Nama" required>
+      <input type="text" placeholder="Alamat" required>
+      <input type="number" placeholder="No Telp" required>
+
+      <div class="two-column">
+        <input type="text" placeholder="Tempat Lahir" required>
+        <input type="date" required>
+      </div>
+
+      <div class="two-column">
+        <select required>
+          <option value="">Jenis Kelamin</option>
+          <option>Laki-laki</option>
+          <option>Perempuan</option>
+        </select>
+        <select required>
+          <option value="">Agama</option>
+          <option>Islam</option>
+          <option>Kristen</option>
+          <option>Katolik</option>
+          <option>Hindu</option>
+          <option>Buddha</option>
+          <option>Konghucu</option>
+        </select>
+      </div>
+
+      <div class="two-column">
+        <div class="hobi-group">
+          <select onchange="tampilkanInput(this)" required>
+            <option value="">Pilih Hobi</option>
+            <option>Membaca</option>
+            <option>Menulis</option>
+            <option>Olahraga</option>
+            <option value="lainnya">Lainnya</option>
+          </select>
+          <input type="text" id="hobiLain" placeholder="Tuliskan hobi lainnya" style="display:none;">
+        </div>
+        <input type="text" placeholder="Sosial Media">
+      </div>
+
+      <div class="upload-box">
+        <label>Upload Foto</label>
+        <input type="file" accept="image/*">
+      </div>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= LOGIN ================= -->
+<section id="login" class="login-center">
+  <video autoplay muted loop playsinline class="bg-video">
+    <source src="background.mp4" type="video/mp4">
+  </video>
+
+  <div class="login-glass">
+    <h2>LOGIN</h2>
+    <form>
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <div class="remember-forgot">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#">Forgot password?</a>
+      </div>
+      <button type="submit" class="btn-login">LOGIN</button>
+      <div class="divider"><span>OR</span></div>
+      <button type="button" class="btn-signup">SIGN UP</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Anastasya Maharani Putri</p>
+</footer>
+
+<script>
+  const text = "Anastasya Maharani Putri";
+  const typingElement = document.querySelector(".typing-text");
+  let index = 0;
+  function typeEffect() {
+    if (index < text.length) {
+      typingElement.textContent += text.charAt(index);
+      index++;
+      setTimeout(typeEffect, 120);
+    }
+  }
+  window.onload = typeEffect;
+
+  function tampilkanInput(select) {
+    const input = document.getElementById('hobiLain');
+    input.style.display = select.value === 'lainnya' ? 'block' : 'none';
+  }
+</script>
+
+</body>
+</html>
